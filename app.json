@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "ApSpark",
+    "slug": "apspark",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0A0E",
+    "splash": {
+      "backgroundColor": "#0A0A0E"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.apshah.apspark"
+    },
+    "android": {
+      "backgroundColor": "#0A0A0E",
+      "package": "com.apshah.apspark"
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "ApSpark"
+    }
+  }
+}
